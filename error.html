@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Error Handling</title>
+</head>
+
+<body>
+
+    <h2>JavaScript Error Handling and arrow function</h2>
+    <p>This example demonstrates how to use <b>catch</b> to display an error.</p>
+
+    <!-- This is where the error message will be displayed -->
+    <p id="result"></p>
+
+    <script>
+        // 1. Define an arrow function to calculate a product
+        const product = (a, b) => a * b;
+
+        // 2. Try and Catch block to handle errors
+        try {
+            // Purposefully committing an error by referencing an undefined variable 'a'
+            document.getElementById("result").innerHTML = a;
+
+            // Note: If you want it to succeed instead, you would call the function like this:
+            // document.getElementById("result").innerHTML = product(5, 4);
+        }
+        catch (err) {
+            // 3. Display the error message in the <p> tag with id "result"
+            document.getElementById("result").innerHTML = err.message;
+        }
+    </script>
+
+</body>
+
+</html>
